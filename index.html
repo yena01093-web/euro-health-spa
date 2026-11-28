@@ -486,20 +486,20 @@ section[id]{scroll-margin-top:80px}
     <div class="euro-music-copy">
       <div class="eyebrow">EURO SOUND / 01</div>
       <h2 class="section-title" id="musicHeadline">파워 뮤직존</h2>
-      <p class="section-sub">Grind Vibe의 ‘첫 비트부터 심박수 폭발’ 운동 플레이리스트예요. 헬스와 러닝에 어울리는 EDM·힙합을 약 1시간 21분 담았어요.</p>
+      <p class="section-sub">Grind Vibe의 ‘첫 비트부터 심박수 폭발’ 운동 플레이리스트예요. 헬스와 러닝에 어울리는 EDM·힙합을 약 1시간 21분 담았어요. 재생을 누르면 유튜브에서 바로 열려요.</p>
       <a class="btn btn-primary music-cta" href="https://www.youtube.com/watch?v=XrUNOYMFd58" target="_blank" rel="noopener noreferrer">YouTube에서 영상 열기 <span aria-hidden="true">↗</span></a>
     </div>
     <div class="euro-music-player">
       <div class="intro-video-box">
         <a id="euroGymPoster" class="gym-poster" href="https://www.youtube.com/watch?v=XrUNOYMFd58" target="_blank" rel="noopener noreferrer" aria-label="YouTube에서 운동 음악 영상 재생"><img src="https://i.ytimg.com/vi/XrUNOYMFd58/maxresdefault.jpg" alt="" loading="lazy"><span class="gym-play-mark" aria-hidden="true">▶</span></a>
-        <iframe id="euroGymPlayer" hidden data-src="https://www.youtube.com/embed/XrUNOYMFd58?rel=0&amp;playsinline=1" title="Grind Vibe 첫 비트부터 심박수 폭발 운동 플레이리스트" width="560" height="315" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; autoplay" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe id="euroGymPlayer" data-embed-disabled="true" hidden data-src="https://www.youtube.com/embed/XrUNOYMFd58?rel=0&amp;playsinline=1" title="Grind Vibe 첫 비트부터 심박수 폭발 운동 플레이리스트" width="560" height="315" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; autoplay" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
     </div>
   </div>
 </section>
 
 <script>
-  if (location.protocol === 'http:' || location.protocol === 'https:') {
+  if ((location.protocol === 'http:' || location.protocol === 'https:') && document.getElementById('euroGymPlayer').dataset.embedDisabled !== 'true') {
     const euroGymFrame = document.getElementById('euroGymPlayer');
     euroGymFrame.src = euroGymFrame.dataset.src;
     euroGymFrame.hidden = false;
